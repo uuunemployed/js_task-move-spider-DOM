@@ -1,0 +1,2 @@
+var t=document.querySelector(".spider");document.addEventListener("click",function(e){var i=e.target.closest(".wall");if(i){var n=i.getBoundingClientRect(),c=t.offsetWidth/2,a=t.offsetHeight/2,l=e.clientX-n.left-c,o=e.clientY-n.top-a;l=Math.max(0,Math.min(l,i.clientWidth-t.offsetWidth)),o=Math.max(0,Math.min(o,i.clientHeight-t.offsetHeight)),t.style.top="".concat(o,"px"),t.style.left="".concat(l,"px")}});
+//# sourceMappingURL=index.b5865fa3.js.map
